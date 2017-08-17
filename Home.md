@@ -8,3 +8,13 @@ There are 2 tricks to understand here:
     This is how the hierarchy looks: ViewController->View->Scroll View->View(content view)-> ALL UI elements
 
 2. UIView (content view) will have a 'bottom' constraint that is linked to the LAST content items bottom layout. 
+
+Other info: 
+
+The TextView is setup to not auto scroll its content hence it grows dynamically.
+
+This project also shows how to auto scroll to the top of Scroll View using animation.
+
+The scroll view is set to hide the keyboard when the user scroll the scroll view.
+
+
